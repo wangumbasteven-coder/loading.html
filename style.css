@@ -1,0 +1,47 @@
+body{
+    font:  sans-serif;
+    background-color:wheat;
+    text-align: center;
+
+
+
+
+}
+main heading{
+    text-align: center;
+    color: black;
+font-size: large;
+
+}
+ #itro{
+    color: black;
+    text-align: center;
+    font-size: 1.7em;
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border: 20px solid black;
+
+
+ }
+ p{
+    display: inline;
+ }
+span{
+    display: block;
+}
+container {
+    display: inline-block;
+    width: 200px;
+    height: inherit;
+    border-radius: 20px;
+
+}
+#p-one {
+   display: none; 
+   color: cornflowerblue;
+}
+fixed-nav{
+    position: fixed;
+    text-align: center;
+}
